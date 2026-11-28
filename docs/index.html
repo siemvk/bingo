@@ -23,7 +23,9 @@
         .card {
             max-width: 400px;
             text-align: center;
-            background-color: #252729;
+            background-color: #ffffff;
+            color: #000000;
+            border: 2px solid #000000;
             padding: 20px;
             border-radius: 10px;
             margin: auto
@@ -31,6 +33,114 @@
 
         .card div {
             margin-bottom: 10px;
+        }
+
+        /* Hoog contrast: witte pagina, zwarte tekst, zwarte randen.
+           Knoppen zijn zwart met witte tekst, anders onleesbaar.
+           .blue van Materialize zet de achtergrond met !important. */
+        html,
+        body {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        .card,
+        .modal,
+        .modal-header,
+        .modal-content,
+        .modal-footer {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        .card,
+        .modal {
+            border: 2px solid #000000 !important;
+        }
+
+        .card h1, .card h2, .card h3, .card h4, .card h5, .card h6,
+        .modal h1, .modal h2, .modal h3, .modal h4, .modal h5, .modal h6,
+        .card p, .modal p,
+        #code, #pin-pop, #adminPin, #bingoGetal, #getalOud {
+            color: #000000 !important;
+        }
+
+        .input-field.outlined input,
+        .input-field.outlined textarea,
+        .input-field input {
+            color: #000000 !important;
+            background-color: #ffffff !important;
+            border: 2px solid #000000 !important;
+            caret-color: #000000;
+        }
+
+        .input-field.outlined input:focus:not([readonly]),
+        .input-field.outlined textarea:focus:not([readonly]),
+        .input-field input:focus:not([readonly]) {
+            border: 2px solid #000000 !important;
+            box-shadow: none !important;
+            margin-left: 0 !important;
+        }
+
+        .input-field label,
+        .input-field .prefix,
+        .input-field .prefix.active {
+            color: #000000 !important;
+        }
+
+        /* Drijvende labels van Materialize krijgen anders een transparante achtergrond
+           die de rand doorsnijdt; houd die wit. */
+        .input-field.outlined input:not(:placeholder-shown) + label,
+        .input-field.outlined textarea:not(:placeholder-shown) + label,
+        .input-field.outlined input:focus + label,
+        .input-field.outlined textarea:focus + label,
+        .input-field.outlined input:focus:not([readonly]) + label,
+        .input-field.outlined textarea:focus:not([readonly]) + label {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        .btn,
+        .btn.filled,
+        .btn-flat,
+        .btn-floating,
+        .btn-floating.blue,
+        .btn-floating.btn-large,
+        .btn-floating.btn-large.blue,
+        a.btn,
+        a.btn-floating,
+        button.btn,
+        button.btn-flat,
+        button.btn-floating {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+            border: 2px solid #000000 !important;
+            box-shadow: none !important;
+        }
+
+        .btn:hover,
+        .btn.filled:hover,
+        .btn:focus,
+        .btn.filled:focus,
+        .btn-floating:hover,
+        .btn-floating:focus,
+        .btn-floating.blue:hover,
+        .btn-floating.blue:focus,
+        .btn-flat:hover,
+        .btn-flat:focus,
+        a.btn:hover,
+        a.btn:focus {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+        }
+
+        .btn i,
+        .btn .material-icons,
+        .btn-floating i,
+        .btn-floating .material-icons,
+        a.btn i,
+        button.btn-floating i {
+            color: #ffffff !important;
         }
     </style>
 </head>
